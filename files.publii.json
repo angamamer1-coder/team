@@ -1,0 +1,192 @@
+[
+    {
+        "path": "404.html",
+        "type": "file",
+        "md5": "dac0b32f7f562aaa4a956f49397f072d"
+    },
+    {
+        "path": "assets",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "assets/css",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/assets/css/editor.css",
+        "type": "file",
+        "md5": "4202808df745f2ac7ab250606fa0d272"
+    },
+    {
+        "path": "/assets/css/main.css",
+        "type": "file",
+        "md5": "fa238f48f9a2ab93b0c59a116e831bca"
+    },
+    {
+        "path": "/assets/css/style.css",
+        "type": "file",
+        "md5": "11bee19e86e8eda2cf9a60efd975666d"
+    },
+    {
+        "path": "assets/dynamic",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "assets/js",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/assets/js/scripts.js",
+        "type": "file",
+        "md5": "e9e5c3efbaa696d1490988cf5b30e23b"
+    },
+    {
+        "path": "/assets/js/scripts.min.js",
+        "type": "file",
+        "md5": "700105c316933a8202041b6415abb233"
+    },
+    {
+        "path": "/assets/js/svg-fix.js",
+        "type": "file",
+        "md5": "9b7d020c55e2b4f77ab40c97f88f9ff4"
+    },
+    {
+        "path": "/assets/js/svg-map.js",
+        "type": "file",
+        "md5": "ff4392540fcf4c3d3f5e03806e112816"
+    },
+    {
+        "path": "assets/svg",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/assets/svg/svg-map.svg",
+        "type": "file",
+        "md5": "cf04dfd5c3cc64e0be44692fe7d976a6"
+    },
+    {
+        "path": "authors",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "authors/myr",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/authors/myr/index.html",
+        "type": "file",
+        "md5": "39a311f2c9ca2f1fa600f9ce4476acda"
+    },
+    {
+        "path": "exploring-online-quran-teaching-websites-the-future-of-quran-education",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/exploring-online-quran-teaching-websites-the-future-of-quran-education/index.html",
+        "type": "file",
+        "md5": "c9b6b9139dbfe21a71bef43b3e3a4948"
+    },
+    {
+        "path": "feed.json",
+        "type": "file",
+        "md5": "54e445e146c6acf1a925ee9d97566fcf"
+    },
+    {
+        "path": "feed.xml",
+        "type": "file",
+        "md5": "8d035abf3710dd86ddfaa4a1efda84ad"
+    },
+    {
+        "path": "index.html",
+        "type": "file",
+        "md5": "22878c9bd53bc984d2c4c9466783a65f"
+    },
+    {
+        "path": "media",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "media/website",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/website/images-11.jfif",
+        "type": "file",
+        "md5": "357925d846f8e0be87f57664ad2b23fd"
+    },
+    {
+        "path": "online-quran-teaching-websites-a-modern-solution-for-learning-the-holy-quran",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/online-quran-teaching-websites-a-modern-solution-for-learning-the-holy-quran/index.html",
+        "type": "file",
+        "md5": "f8aaac5c5e119d7bf267e533c0936ae2"
+    },
+    {
+        "path": "quran-reading-online-with-tajweed-a-complete-guide-to-perfecting-your-recitation",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/quran-reading-online-with-tajweed-a-complete-guide-to-perfecting-your-recitation/index.html",
+        "type": "file",
+        "md5": "5a880e08e9d2040ddca74eaaf6d3f8cd"
+    },
+    {
+        "path": "quran-reading-online-with-tajweed-a-modern-path-to-perfect-recitation-and-spiritual-growth",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/quran-reading-online-with-tajweed-a-modern-path-to-perfect-recitation-and-spiritual-growth/index.html",
+        "type": "file",
+        "md5": "b21725de6b4c58fed0338d29d383d9d3"
+    },
+    {
+        "path": "quran-reading-online-with-tajweed-learn-to-recite-the-quran-correctly-from-anywhere",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/quran-reading-online-with-tajweed-learn-to-recite-the-quran-correctly-from-anywhere/index.html",
+        "type": "file",
+        "md5": "8cd6cb921e52b856168dffb8c1db4527"
+    },
+    {
+        "path": "robots.txt",
+        "type": "file",
+        "md5": "8d71e3de35c9e77d276780d7ef0a6337"
+    },
+    {
+        "path": "sitemap.xml",
+        "type": "file",
+        "md5": "274dfdeae3f52eb8809e1034b5975291"
+    },
+    {
+        "path": "sitemap.xsl",
+        "type": "file",
+        "md5": "03c2f9a7fdcc46ff05c435907614a0b8"
+    },
+    {
+        "path": "tags",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/tags/index.html",
+        "type": "file",
+        "md5": "90d1bf71ae0a8ccc97d2a194b4717dec"
+    }
+]
